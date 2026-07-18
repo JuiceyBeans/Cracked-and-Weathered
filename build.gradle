@@ -1,3 +1,5 @@
+import com.diffplug.gradle.spotless.SpotlessTask
+
 plugins {
     id 'idea'
     id 'java-library'
@@ -80,6 +82,10 @@ obfuscation {
 }
 
 apply from: "$rootDir/gradle/scripts/spotless.gradle"
+tasks.withType(SpotlessTask).configureEach {
+    notCompatibleWithConfigurationCache("Spotless is incompatible with configuration cache currently")
+}
+
 
 dependencies {
 }
