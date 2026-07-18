@@ -1,0 +1,52 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "crackedandweathered:block/cracked_overlay"
+      },
+      "when": {
+        "down": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "crackedandweathered:block/cracked_overlay"
+      },
+      "when": {
+        "east": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "crackedandweathered:block/cracked_overlay"
+      },
+      "when": {
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "crackedandweathered:block/cracked_overlay"
+      },
+      "when": {
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "crackedandweathered:block/cracked_overlay"
+      },
+      "when": {
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "crackedandweathered:block/cracked_overlay"
+      },
+      "when": {
+        "west": "true"
+      }
+    }
+  ]
+}
