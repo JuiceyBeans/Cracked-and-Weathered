@@ -1,7 +1,7 @@
 package com.juiceybeans.crackedandweathered;
 
-import com.juiceybeans.crackedandweathered.init.ModBlocks;
-import com.juiceybeans.crackedandweathered.init.ModCreativeModeTabs;
+import com.juiceybeans.crackedandweathered.init.CAWBlocks;
+import com.juiceybeans.crackedandweathered.init.CAWCreativeModeTabs;
 
 import net.minecraft.resources.ResourceLocation;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -20,8 +20,8 @@ public class CrackedAndWeathered {
     public CrackedAndWeathered() {
         IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
 
-        ModBlocks.init(bus);
-        ModCreativeModeTabs.init(bus);
+        CAWBlocks.init(bus);
+        CAWCreativeModeTabs.init(bus);
     }
 
     public static ResourceLocation id(String path) {

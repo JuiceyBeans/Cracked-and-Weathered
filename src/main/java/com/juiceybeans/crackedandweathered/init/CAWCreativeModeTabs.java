@@ -11,17 +11,17 @@ import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.RegistryObject;
 
-public class ModCreativeModeTabs {
+public class CAWCreativeModeTabs {
 
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister
             .create(Registries.CREATIVE_MODE_TAB, CrackedAndWeathered.MOD_ID);
 
     public static final RegistryObject<CreativeModeTab> CAW_TAB = CREATIVE_MODE_TABS.register(
             "cracked_and_weathered_tab",
-            () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModBlocks.CRACKED_OVERLAY.get()))
+            () -> CreativeModeTab.builder().icon(() -> new ItemStack(CAWBlocks.CRACKED_OVERLAY_TYPE_A.get()))
                     .title(Component.translatable("creativetab.cracked_and_weathered_tab"))
                     .displayItems((param, output) -> {
-                        for (RegistryObject<Block> block : ModBlocks.BLOCKS.getEntries()) {
+                        for (RegistryObject<Block> block : CAWBlocks.BLOCKS.getEntries()) {
                             output.accept(block.get());
                         }
                     })

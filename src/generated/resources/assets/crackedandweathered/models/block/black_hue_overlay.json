@@ -1,6 +1,6 @@
 {
   "parent": "crackedandweathered:block/caw_multiface",
   "textures": {
-    "texture": "crackedandweathered:block/cracked_overlay"
+    "texture": "crackedandweathered:block/hue_overlay"
   }
 }

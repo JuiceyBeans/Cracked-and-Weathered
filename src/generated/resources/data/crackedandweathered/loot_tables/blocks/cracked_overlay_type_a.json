@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "crackedandweathered:cracked_overlay_type_a"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "crackedandweathered:blocks/cracked_overlay_type_a"
+}

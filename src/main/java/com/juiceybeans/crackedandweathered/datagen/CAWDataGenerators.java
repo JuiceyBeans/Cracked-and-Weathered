@@ -10,8 +10,6 @@ import net.minecraftforge.data.event.GatherDataEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 
-import java.util.Collections;
-import java.util.List;
 import java.util.concurrent.CompletableFuture;
 
 @Mod.EventBusSubscriber(modid = CrackedAndWeathered.MOD_ID, bus = Mod.EventBusSubscriber.Bus.MOD)
@@ -24,8 +22,9 @@ public class CAWDataGenerators {
         ExistingFileHelper existingFileHelper = event.getExistingFileHelper();
         CompletableFuture<HolderLookup.Provider> lookupProvider = event.getLookupProvider();
 
+        generator.addProvider(event.includeServer(), CAWLootTableProvider.create(packOutput));
         generator.addProvider(event.includeServer(),
-                new CAWLootTableProvider(packOutput, Collections.emptySet(), List.of()));
+                new CAWBlockTagsProvider(packOutput, lookupProvider, existingFileHelper));
 
         generator.addProvider(event.includeClient(), new CAWBlockStateProvider(packOutput, existingFileHelper));
         generator.addProvider(event.includeClient(), new CAWItemModelProvider(packOutput, existingFileHelper));
