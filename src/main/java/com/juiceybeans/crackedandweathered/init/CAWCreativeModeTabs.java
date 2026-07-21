@@ -18,11 +18,11 @@ public class CAWCreativeModeTabs {
 
     public static final RegistryObject<CreativeModeTab> CAW_TAB = CREATIVE_MODE_TABS.register(
             "cracked_and_weathered_tab",
-            () -> CreativeModeTab.builder().icon(() -> new ItemStack(CAWBlocks.CRACKED_OVERLAY_TYPE_A.get()))
+            () -> CreativeModeTab.builder().icon(() -> new ItemStack(CAWBlocks.CREATIVE_ICON.get()))
                     .title(Component.translatable("creativetab.cracked_and_weathered_tab"))
                     .displayItems((param, output) -> {
                         for (RegistryObject<Block> block : CAWBlocks.BLOCKS.getEntries()) {
-                            output.accept(block.get());
+                            if (!(block == CAWBlocks.CREATIVE_ICON)) output.accept(block.get());
                         }
                     })
                     .build());
