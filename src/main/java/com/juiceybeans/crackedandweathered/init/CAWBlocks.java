@@ -30,7 +30,8 @@ public class CAWBlocks {
 
     public static final RegistryObject<Block> CRACKED_OVERLAY_TYPE_A = registerBlock("cracked_overlay_type_a",
             () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.CRACKED_STONE_BRICKS)));
-    public static final RegistryObject<Block> CRACKED_OVERLAY_TYPE_A_LIGHT = registerBlock("cracked_overlay_type_a_light",
+    public static final RegistryObject<Block> CRACKED_OVERLAY_TYPE_A_LIGHT = registerBlock(
+            "cracked_overlay_type_a_light",
             () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.CRACKED_STONE_BRICKS)));
     public static final RegistryObject<Block> CRACKED_OVERLAY_TYPE_B = registerBlock("cracked_overlay_type_b",
             () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.CRACKED_STONE_BRICKS)));
