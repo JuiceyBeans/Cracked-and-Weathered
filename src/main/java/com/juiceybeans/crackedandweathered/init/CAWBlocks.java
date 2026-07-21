@@ -30,6 +30,8 @@ public class CAWBlocks {
 
     public static final RegistryObject<Block> CRACKED_OVERLAY_TYPE_A = registerBlock("cracked_overlay_type_a",
             () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.CRACKED_STONE_BRICKS)));
+    public static final RegistryObject<Block> CRACKED_OVERLAY_TYPE_A_LIGHT = registerBlock("cracked_overlay_type_a_light",
+            () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.CRACKED_STONE_BRICKS)));
     public static final RegistryObject<Block> CRACKED_OVERLAY_TYPE_B = registerBlock("cracked_overlay_type_b",
             () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.CRACKED_STONE_BRICKS)));
     public static final RegistryObject<Block> CRACKED_OVERLAY_TYPE_C = registerBlock("cracked_overlay_type_c",
@@ -40,8 +42,13 @@ public class CAWBlocks {
             () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.MOSS_BLOCK)));
     public static final RegistryObject<Block> MOSSY_OVERLAY_TYPE_B = registerBlock("mossy_overlay_type_b",
             () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.MOSS_BLOCK)));
+    public static final RegistryObject<Block> MOSSY_OVERLAY_TYPE_C = registerBlock("mossy_overlay_type_c",
+            () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.MOSS_BLOCK)));
     public static final RegistryObject<Block> MOSSY_OVERHANG = registerBlock("mossy_overhang",
             () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.MOSS_BLOCK)));
+
+    public static final RegistryObject<Block> CREATIVE_ICON = registerBlock("creative_icon",
+            () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.BRICKS)));
 
     public static void registerHueOverlays() {
         for (DyeColor color : DyeColor.values()) {

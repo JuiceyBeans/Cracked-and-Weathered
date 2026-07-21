@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "crackedandweathered:block/cracked_overlay_type_a_light"
+  }
+}
