@@ -40,6 +40,8 @@ public class CAWBlocks {
             () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.MOSS_BLOCK)));
     public static final RegistryObject<Block> MOSSY_OVERLAY_TYPE_B = registerBlock("mossy_overlay_type_b",
             () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.MOSS_BLOCK)));
+    public static final RegistryObject<Block> MOSSY_OVERHANG = registerBlock("mossy_overhang",
+            () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.MOSS_BLOCK)));
 
     public static void registerHueOverlays() {
         for (DyeColor color : DyeColor.values()) {
