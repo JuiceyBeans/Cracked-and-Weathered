@@ -25,3 +25,6 @@ run-data
 src/generated/resources/.cache
 
 repo
+
+# art files
+*.xcf
