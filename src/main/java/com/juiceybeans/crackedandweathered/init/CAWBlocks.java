@@ -39,6 +39,19 @@ public class CAWBlocks {
             () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.CRACKED_STONE_BRICKS)));
     public static final RegistryObject<Block> CRACKED_OVERLAY_TYPE_D = registerBlock("cracked_overlay_type_d",
             () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.CRACKED_STONE_BRICKS)));
+    public static final RegistryObject<Block> CRACKED_OVERLAY_TYPE_E = registerBlock("cracked_overlay_type_e",
+            () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.CRACKED_STONE_BRICKS)));
+    public static final RegistryObject<Block> CRACKED_OVERLAY_TYPE_E_DARK = registerBlock("cracked_overlay_type_e_dark",
+            () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.CRACKED_STONE_BRICKS)));
+    public static final RegistryObject<Block> CRACKED_OVERLAY_TYPE_F = registerBlock("cracked_overlay_type_f",
+            () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.CRACKED_STONE_BRICKS)));
+    public static final RegistryObject<Block> CRACKED_OVERLAY_TYPE_F_DARK = registerBlock("cracked_overlay_type_f_dark",
+            () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.CRACKED_STONE_BRICKS)));
+    public static final RegistryObject<Block> CRACKED_OVERLAY_TYPE_G = registerBlock("cracked_overlay_type_g",
+            () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.CRACKED_STONE_BRICKS)));
+    public static final RegistryObject<Block> CRACKED_OVERLAY_TYPE_G_DARK = registerBlock("cracked_overlay_type_g_dark",
+            () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.CRACKED_STONE_BRICKS)));
+
     public static final RegistryObject<Block> MOSSY_OVERLAY_TYPE_A = registerBlock("mossy_overlay_type_a",
             () -> new BaseMultifaceBlock(BlockBehaviour.Properties.copy(Blocks.MOSS_BLOCK)));
     public static final RegistryObject<Block> MOSSY_OVERLAY_TYPE_B = registerBlock("mossy_overlay_type_b",
